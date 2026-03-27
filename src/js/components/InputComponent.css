@@ -1,0 +1,73 @@
+
+
+.taskContainer {
+    background: #fff;
+    margin: 30px auto;
+    width: 550px; 
+    box-shadow: 0 2px 4px 0 rgba(0, 0, 0, 0.2), 
+                0 25px 50px 0 rgba(0, 0, 0, 0.1);
+    position: relative;
+}
+
+.taskEntry {
+    width: 100%;
+    font-size: 24px;
+    font-family: inherit;
+    font-weight: 300;
+    line-height: 1.4em;
+    padding: 16px 16px 16px 60px;
+    border: none;
+    background: rgba(0, 0, 0, 0.003);
+    box-shadow: inset 0 -2px 1px rgba(0,0,0,0.03);
+    outline: none;
+    box-sizing: border-box;
+}
+
+.pendingTasks {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.pendingTasks li {
+    position: relative;
+    font-size: 24px;
+    border-bottom: 1px solid #ededed;
+    padding: 15px 15px 15px 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #4d4d4d;
+    font-weight: 300;
+}
+
+
+.delete-btn {
+    display: none; 
+    color: #cc9a9a;
+    background: none;
+    border: none;
+    cursor: pointer;
+    font-size: 20px;
+    transition: color 0.2s ease-out;
+}
+
+
+.pendingTasks li:hover .delete-btn {
+    display: block;
+}
+
+.delete-btn:hover {
+    color: #af5b5e;
+}
+
+
+.tasksLeft {
+    color: #777;
+    padding: 10px 15px;
+    height: 20px;
+    text-align: left;
+    border-top: 1px solid #e6e6e6;
+    font-size: 14px;
+    font-weight: 300;
+}
